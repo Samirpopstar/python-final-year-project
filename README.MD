@@ -2,6 +2,9 @@
 
 This project is a basic ATM simulator that runs in the command line. It lets the user log in with a PIN, check their balance, deposit or withdraw money and exit the system. Each part of the program is handled by a separate function to keep things organized and easy to understand.
 
+## DISCLAIMER
+ATM PIN: 1234 (Use this pin when asked to enter the pin which is in main function to verify the user's pin number)
+
 ## Functions
 
 1. `verify_pin(correct_pin)`:
